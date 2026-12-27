@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS school_basic;
+USE school_basic;
+
+CREATE TABLE admission (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  dob DATE NOT NULL,
+  class INT NOT NULL,
+  guardian VARCHAR(100) NOT NULL,
+  phone VARCHAR(15) NOT NULL,
+  address VARCHAR(255) NOT NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'Pending'
+);
